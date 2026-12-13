@@ -1,18 +1,27 @@
 # Operational Training Simulation Management System
-Self-directed Business Analysis & Systems Testing portfolio project.
 
-## Contents
-- BRD/FRD document
-- Excel traceability, test, defect, change and release registers
-- Python prototype and unit tests
-- Portfolio presentation outline
+A self-directed Business Analysis and Systems Testing portfolio project demonstrating requirements analysis, system design, prototyping, testing, and documentation.
 
-## Start here
-1. Read `01_Business_Requirements/Project_BRD_and_FRS.docx`.
-2. Review `05_Testing_and_Acceptance/Requirements_Testing_and_Change_Registers.xlsx`.
-3. In `08_Prototype`, run `python simulation.py`.
-4. Run `python -m unittest -v`.
-5. Replace all Not Run/Open/Pending entries only after you execute the tests.
+## Project Contents
 
-## Integrity
-Fictional educational case study only. Not a NAV CANADA project or operational aviation system. Do not claim professional aviation experience, actual vendor management, production release ownership or real stakeholder sign-off.
+- `01_Business_Requirements/` – Business Requirements and Functional Requirements.
+- `04_System_Design/` – System Design Overview.
+- `05_Testing_and_Acceptance/` – Requirements traceability, testing, change registers, and test execution reports.
+- `08_Prototype/` – Python training-session prototype, browser dashboard, and automated tests.
+- `09_Portfolio_Presentation/` – Portfolio presentation outline.
+
+## Running the Prototype
+
+From the project root, run `cd 08_Prototype` followed by `python3 web_app.py`.
+
+Open `http://127.0.0.1:8000` in your browser.
+
+## Running Automated Tests
+
+From the project root, run `python3 -m unittest discover -s 08_Prototype -v`.
+
+Latest test result: **19 tests passed**.
+
+## Project Scope
+
+This is an educational demonstration using synthetic data only. It is not an aviation simulator and is not connected to live aviation systems.
