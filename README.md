@@ -25,3 +25,19 @@ Latest test result: **19 tests passed**.
 ## Project Scope
 
 This is an educational demonstration using synthetic data only. It is not an aviation simulator and is not connected to live aviation systems.
+
+## Application Screenshots
+
+The prototype demonstrates the complete training session lifecycle, including event generation, session controls and activity tracking.
+
+### 1. Dashboard
+![Training Session Dashboard](08_Prototype/screenshots/dashboard.png)
+
+### 2. Running Session
+![Running Session](08_Prototype/screenshots/running-session.png)
+
+### 3. Paused Session
+![Paused Session](08_Prototype/screenshots/paused-session.png)
+
+### 4. Ended Session
+![Ended Session](08_Prototype/screenshots/ended-session.png)
