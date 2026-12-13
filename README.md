@@ -2,6 +2,14 @@
 
 A self-directed Business Analysis and Systems Testing portfolio project demonstrating requirements analysis, system design, prototyping, testing, and documentation.
 
+## Live Demo
+
+**Try the application:** https://training-simulation-demo.onrender.com
+
+The live prototype demonstrates the training session lifecycle, including session controls, event generation, activity tracking and CSV export.
+
+*Note: The demo runs on Render's free instance and may take a little longer to load after inactivity.* 
+
 ## Project Contents
 
 - `01_Business_Requirements/` – Business Requirements and Functional Requirements.
